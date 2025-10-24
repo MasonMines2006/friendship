@@ -1,2 +1,4 @@
 # friendship
+
 hi
+bye
